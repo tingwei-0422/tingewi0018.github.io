@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>周廷瑋 Ting-Wei Chou | 個人網頁</title>
+  <meta name="description" content="南台科技大學資訊工程系周廷瑋的個人網站，展示本學期網頁與 React 開發課程內容及期末專題應用。">
+  
+  <!-- Google Fonts: Outfit for headings, Inter for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Decorative Blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-text">TWC.</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="#hero" class="nav-link active">首頁</a>
+        <a href="#about" class="nav-link">關於我</a>
+        <a href="#courses" class="nav-link">課程學習</a>
+        <a href="#project" class="nav-link">期末專題</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="切換主題">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="mobile-menu-toggle" aria-label="選單">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-container">
+            <span class="welcome-badge">Welcome to my space</span>
+          </div>
+          
+          <!-- Auto-switching Title Container -->
+          <div class="switching-container">
+            <h1 id="switching-name" class="switching-item">周廷瑋</h1>
+            <h2 id="switching-dept" class="switching-item sub-heading">南台科技大學 資訊工程系</h2>
+          </div>
+
+          <p class="hero-desc">
+            <span id="typed-text"></span><span class="cursor">|</span>
+          </p>
+          
+          <div class="hero-buttons">
+            <a href="#project" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> 瀏覽期末專題
+            </a>
+            <a href="#courses" class="btn btn-secondary">
+              課程學習成果
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="avatar-glow"></div>
+          <div class="avatar-card">
+            <img src="avatar.jpg" alt="周廷瑋的大頭貼" class="avatar-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">關於我</h2>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-info-card glass">
+            <div class="profile-header">
+              <i class="fa-solid fa-graduation-cap info-icon"></i>
+              <h3>學歷與專業背景</h3>
+            </div>
+            <p class="about-p">
+              我是周廷瑋，目前就讀於<strong>南台科技大學 資訊工程系 (STUST CSIE)</strong>。
+              熱衷於探索軟體開發技術，尤其在網頁前端開發及 React 框架的架構設計上投入了許多學習心力。
+            </p>
+            <p class="about-p">
+              本學期透過系統化的實作課程，從基礎的 HTML/CSS 排版開始，逐步深入 React 的 Component 設計、狀態管理（Hooks）以及非同步 API 串接，並在期末成功開發出完整的 Web 應用程式。
+            </p>
+          </div>
+
+          <div class="about-skills-card glass">
+            <div class="profile-header">
+              <i class="fa-solid fa-code info-icon"></i>
+              <h3>學習技術棧</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-name">
+                  <span>HTML5 / CSS3</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name">
+                  <span>JavaScript (ES6+)</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name">
+                  <span>React / Vite</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name">
+                  <span>API Integration</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Course Highlights Section -->
+    <section id="courses" class="courses-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Learning Path</span>
+          <h2 class="section-title">本學期課程內容</h2>
+        </div>
+
+        <div class="courses-grid">
+          <!-- Course Card: W3Schools -->
+          <div class="course-card glass">
+            <div class="course-icon-box orange">
+              <i class="fa-brands fa-html5"></i>
+            </div>
+            <h3>網頁基礎自學</h3>
+            <span class="course-source">W3Schools 課程</span>
+            <p class="course-desc">
+              奠定網頁結構與樣式設計的根基，重點學習網頁標題 (Page Title)、盒模型 (Box Model)、HTML 唯一識別碼 (HTML Id) 以及 CSS 行內區塊排版 (CSS Inline-block)。
+            </p>
+            <div class="course-badges">
+              <span class="c-badge">Page Title</span>
+              <span class="c-badge">BoxModel</span>
+              <span class="c-badge">HTML Id</span>
+              <span class="c-badge">Inline-block</span>
+            </div>
+          </div>
+
+          <!-- Course Card: Unit 1 -->
+          <div class="course-card glass">
+            <div class="course-icon-box blue">
+              <i class="fa-brands fa-react"></i>
+            </div>
+            <h3>單元一：React 框架基礎</h3>
+            <span class="course-source">Google Doc 筆記</span>
+            <p class="course-desc">
+              React 開發的起手式。安裝與準備 Node.js、npm 和 Vite 開發環境。深入理解 React 專案檔案結構，學習 JSX 語法、組件化概念 (Component) 以及屬性傳遞 (Props)，並實作個人名片展示網頁。
+            </p>
+            <div class="course-badges">
+              <span class="c-badge">Node.js / Vite</span>
+              <span class="c-badge">JSX</span>
+              <span class="c-badge">Component</span>
+              <span class="c-badge">Props</span>
+            </div>
+            <a href="https://docs.google.com/document/d/1DyDXYCHUU5WvG6zZ8ewgwFKX_doXVBMAzdCAVSbBxNE/edit?usp=sharing" target="_blank" class="course-link">
+              瀏覽課程筆記 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <!-- Course Card: Unit 2 -->
+          <div class="course-card glass">
+            <div class="course-icon-box purple">
+              <i class="fa-solid fa-anchor"></i>
+            </div>
+            <h3>單元二：React Hook 應用</h3>
+            <span class="course-source">Google Doc 筆記</span>
+            <p class="course-desc">
+              掌握 React 核心狀態。學習 useState 進行狀態管理，與 useEffect 處理副作用及生命週期。深入事件處理、條件渲染與列表渲染，並開發經典的待辦事項網頁 (Todo List)。
+            </p>
+            <div class="course-badges">
+              <span class="c-badge">useState</span>
+              <span class="c-badge">useEffect</span>
+              <span class="c-badge">Event Handling</span>
+              <span class="c-badge">Todo List</span>
+            </div>
+            <a href="https://docs.google.com/document/d/1qhULvu_HMGziuUkPcCxT5ziipkuBWJnQCwe_0w457gg/edit?usp=sharing" target="_blank" class="course-link">
+              瀏覽課程筆記 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <!-- Course Card: Unit 3 -->
+          <div class="course-card glass">
+            <div class="course-icon-box green">
+              <i class="fa-solid fa-cloud-sun"></i>
+            </div>
+            <h3>單元三：進階 Hook 與 API</h3>
+            <span class="course-source">Google Doc 筆記</span>
+            <p class="course-desc">
+              React 的進階實務開發。掌握 useRef、useMemo、useCallback 及 useContext。學習利用 Fetch API 與 Axios 在 useEffect 中進行非同步 API 呼叫，處理 Loading 與 Error 狀態以優化體驗，並開發天氣查詢或電影搜尋應用。
+            </p>
+            <div class="course-badges">
+              <span class="c-badge">useRef / useContext</span>
+              <span class="c-badge">Axios / Fetch</span>
+              <span class="c-badge">API Integration</span>
+              <span class="c-badge">Weather App</span>
+            </div>
+            <a href="https://docs.google.com/document/d/1DyDXYCHUU5WvG6zZ8ewgwFKX_doXVBMAzdCAVSbBxNE/edit?tab=t.qiqi692rse4l" target="_blank" class="course-link">
+              瀏覽課程筆記 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Project Section -->
+    <section id="project" class="project-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Final Showcase</span>
+          <h2 class="section-title">期末專題展示</h2>
+        </div>
+
+        <div class="project-featured glass">
+          <div class="project-info">
+            <span class="featured-badge">FEATURED PROJECT</span>
+            <h3 class="project-name">今天吃什麼？ (What to Eat App)</h3>
+            <p class="project-intro">
+              一個為現代人解決「選擇困難症」而設計的餐點推薦 Web 應用。
+              當不知道午餐或晚餐要吃什麼時，本應用能提供好玩的互動隨機輪盤，並允許使用者自訂餐廳清單與篩選條件，讓決定下一餐變得趣味又簡單！
+            </p>
+            
+            <div class="project-features-list">
+              <div class="p-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span><strong>隨機抽籤輪盤</strong>：動態的圓形輪盤轉動音效與視覺，增加決定過程的樂趣。</span>
+              </div>
+              <div class="p-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span><strong>餐廳自訂管理</strong>：隨時新增、刪除餐廳，或調整權重與分類。</span>
+              </div>
+              <div class="p-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span><strong>完全響應式設計</strong>：完美支援手機與桌機瀏覽，出門在外用手機也能輕鬆轉。</span>
+              </div>
+            </div>
+
+            <div class="tech-stack">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Vite</span>
+              <span class="tech-tag">CSS3 Canvas</span>
+              <span class="tech-tag">Local Storage</span>
+              <span class="tech-tag">On Render</span>
+            </div>
+
+            <div class="project-action">
+              <!-- Target _blank is set to open in a new tab -->
+              <a href="https://what-to-eat-app.onrender.com/" target="_blank" class="btn btn-primary btn-glow">
+                <i class="fa-solid fa-external-link"></i> 🚀 新開網頁瀏覽期末專題
+              </a>
+            </div>
+          </div>
+
+          <div class="project-mockup">
+            <div class="mockup-frame">
+              <div class="mockup-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <div class="mockup-url">https://what-to-eat-app.onrender.com/</div>
+              </div>
+              <div class="mockup-body">
+                <div class="wheel-preview-container">
+                  <div class="wheel-pointer">▼</div>
+                  <div class="wheel-circle">
+                    <div class="wheel-sector" style="transform: rotate(0deg) skewY(-30deg); background-color: #6366f1;"><span>拉麵</span></div>
+                    <div class="wheel-sector" style="transform: rotate(60deg) skewY(-30deg); background-color: #a855f7;"><span>火鍋</span></div>
+                    <div class="wheel-sector" style="transform: rotate(120deg) skewY(-30deg); background-color: #ec4899;"><span>便當</span></div>
+                    <div class="wheel-sector" style="transform: rotate(180deg) skewY(-30deg); background-color: #3b82f6;"><span>義大利麵</span></div>
+                    <div class="wheel-sector" style="transform: rotate(240deg) skewY(-30deg); background-color: #10b981;"><span>水餃</span></div>
+                    <div class="wheel-sector" style="transform: rotate(300deg) skewY(-30deg); background-color: #f59e0b;"><span>麥當勞</span></div>
+                  </div>
+                  <div class="wheel-center">GO!</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <p class="copyright">&copy; 2026 周廷瑋 Ting-Wei Chou. All rights reserved.</p>
+        <p class="school-footer">南台科技大學 資訊工程系 (STUST CSIE)</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:jordan@example.com" class="footer-social-link" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com" target="_blank" class="footer-social-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
